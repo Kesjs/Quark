@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Q Icon -->
+  <path d="M24 12C24 17.5228 19.5228 22 14 22C8.47715 22 4 17.5228 4 12C4 6.47715 8.47715 2 14 2C19.5228 2 24 6.47715 24 12Z" fill="#10B981"/>
+  <path d="M14 16C18.4183 16 22 12.4183 22 8C22 3.58172 18.4183 0 14 0C9.58172 0 6 3.58172 6 8C6 12.4183 9.58172 16 14 16Z" fill="white"/>
+  <path d="M14 24L20 30" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Quark Text -->
+  <path d="M40 14H44V34H40V14Z" fill="#111827"/>
+  <path d="M60 14H64V34H60V14Z" fill="#111827"/>
+  <path d="M40 14L52 34H56L44 14H40Z" fill="#10B981"/>
+  <path d="M68 14H72V34H68V14Z" fill="#111827"/>
+  <path d="M80 14H84V34H80V14Z" fill="#111827"/>
+  <path d="M96 14H100V18H96V14Z" fill="#111827"/>
+  <path d="M96 22H100V26H96V22Z" fill="#111827"/>
+  <path d="M96 30H100V34H96V30Z" fill="#111827"/>
+  <path d="M108 14H112V34H108V14Z" fill="#111827"/>
+  <path d="M108 14L120 34H124L112 14H108Z" fill="#10B981"/>
+  <path d="M136 14H140V34H136V14Z" fill="#111827"/>
+  <path d="M152 14H156V18H152V14Z" fill="#111827"/>
+  <path d="M152 22H156V26H152V22Z" fill="#111827"/>
+  <path d="M152 30H156V34H152V30Z" fill="#111827"/>
+  <path d="M164 14H168V18H164V14Z" fill="#111827"/>
+  <path d="M168 18H172V22H168V18Z" fill="#111827"/>
+  <path d="M172 22H176V26H172V22Z" fill="#111827"/>
+  <path d="M176 26H180V30H176V26Z" fill="#111827"/>
+  <path d="M180 30H184V34H180V30Z" fill="#111827"/>
+  <path d="M184 14H188V18H184V14Z" fill="#10B981"/>
+  <path d="M188 18H192V22H188V18Z" fill="#10B981"/>
+  <path d="M192 22H196V26H192V22Z" fill="#10B981"/>
+</svg>

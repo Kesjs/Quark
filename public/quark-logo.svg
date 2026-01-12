@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="48" viewBox="0 0 200 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Deux triangles isocèles superposés -->
+  <path d="M12 36L24 8L36 36H12Z" fill="#10B981" stroke="#10B981" stroke-width="2"/>
+  <path d="M12 36L24 20L36 36H12Z" fill="#0D9F6E" stroke="#0D9F6E" stroke-width="2"/>
+  
+  <!-- Texte Quark -->
+  <path d="M60 14H64V34H60V14Z" fill="#111827"/>
+  <path d="M80 14H84V34H80V14Z" fill="#111827"/>
+  <path d="M60 14L72 34H76L64 14H60Z" fill="#10B981"/>
+  <path d="M88 14H92V34H88V14Z" fill="#111827"/>
+  <path d="M100 14H104V34H100V14Z" fill="#111827"/>
+  <path d="M116 14H120V18H116V14Z" fill="#111827"/>
+  <path d="M116 22H120V26H116V22Z" fill="#111827"/>
+  <path d="M116 30H120V34H116V30Z" fill="#111827"/>
+  <path d="M128 14H132V34H128V14Z" fill="#111827"/>
+  <path d="M128 14L140 34H144L132 14H128Z" fill="#10B981"/>
+  <path d="M156 14H160V34H156V14Z" fill="#111827"/>
+  <path d="M172 14H176V18H172V14Z" fill="#111827"/>
+  <path d="M172 22H176V26H172V22Z" fill="#111827"/>
+  <path d="M172 30H176V34H172V30Z" fill="#111827"/>
+  <path d="M184 14H188V18H184V14Z" fill="#111827"/>
+  <path d="M188 18H192V22H188V18Z" fill="#111827"/>
+  <path d="M192 22H196V26H192V22Z" fill="#111827"/>
+  <path d="M196 26H200V30H196V26Z" fill="#111827"/>
+  <path d="M200 30H204V34H200V30Z" fill="#111827"/>
+</svg>
